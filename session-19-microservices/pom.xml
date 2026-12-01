@@ -19,7 +19,7 @@
     <properties>
         <!-- Spring Cloud: Feign client + load balancer. Its own version line ("release train"),
              like the Spring Boot BOM: one version here sets the versions of all Spring Cloud parts. -->
-        <spring-cloud.version>2025.1.4</spring-cloud.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
     </properties>
 
     <dependencyManagement>
