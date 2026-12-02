@@ -51,7 +51,7 @@
         <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
 
         <!-- Spring Boot sessions (8+) import this version's BOM in their own pom.xml -->
-        <spring-boot.version>4.1.2</spring-boot.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
     </properties>
 
     <dependencyManagement>

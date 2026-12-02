@@ -19,7 +19,7 @@
     <!-- packaging defaults to jar: the package phase builds target/session-06-maven-1.0.0-SNAPSHOT.jar -->
 
     <properties>
-        <commons-lang3.version>3.21.0</commons-lang3.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
     </properties>
 
     <dependencies>
